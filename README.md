@@ -2,16 +2,10 @@
 
 **BUY** | Target price NOK 70 | Share price NOK 54.7 | Upside +28.0% | Expected total return +34.5%
 
-Information as of 12 February 2026, the submission date. This is the revised version of our case: the original submission (HOLD, NOK 60.24) is kept under the git tag `submitted-2026-02-12`, and the changes are listed [below](#what-changed-against-the-submitted-version).
+Information as of 12 February 2026, the submission date. This is the revised version of our case: the original submission was HOLD, NOK 60.24, and the changes are listed [below](#what-changed-against-the-submitted-version).
 
 <p align="center">
   <img src="assets/slide6.png" alt="Valuation slide: football field, target price build, scenarios and WACC sensitivity" width="760"/>
-</p>
-
-## Case team: Forvaltningsgruppen at TIHLDE
-
-<p align="center">
-  <img src="assets/slide2.png" alt="Case team slide" width="700"/>
 </p>
 
 ## The case
@@ -24,7 +18,6 @@ The task was a full equity analysis of **Bouvet ASA** (Oslo Børs: BOUV), a Norw
 | `Pareto Securities Equity research case.pptx` | The four case slides (company, market, financials, valuation) in the official template, with native editable charts |
 | `bouvet-case-2026.xlsx` | The financial model: driver-based forecast, DCF, multiples, sensitivities and integrity checks |
 | `report/bouvet-research-report.pdf` | Six-page research report written in LaTeX (source in `report/`) |
-| `case-information.pdf` | The case brief from Pareto Securities |
 
 Every number in the slides and the report comes from the model.
 
@@ -84,7 +77,6 @@ Open `bouvet-case-2026.xlsx` in Excel 365 or LibreOffice; it recalculates on ope
 | Sensitivity | WACC x terminal growth and peer premium x DCF weight grids, built with `LET` and `SUMPRODUCT` |
 | Checks | 13 integrity checks and a master flag; all read OK |
 | Sources | APA 7 references |
-| Model, FTE, Peer table, Historical multiples, Case | The data supplied with the case, with broken references cleaned up |
 
 How the forecast works:
 
@@ -92,7 +84,7 @@ How the forecast works:
 - **Working days** come from `NETWORKDAYS` on a Norwegian holiday table. The table reproduces Bouvet's reported working days exactly for every year from 2021 to 2024 and for each reported quarter of 2025 (Q1 to Q3).
 - **Salaries** are cost per FTE times FTE, growing with wage inflation. EBITDA margin is an output, so price versus wage growth drives it.
 - **Free cash flow** treats lease payments as an operating cost. The equity bridge then adds cash excluding leases, rolled from NOK 373m at Q3'25 to NOK 435m at 31 Dec 2025E with Q4'25 cash flow less the Q4 interim dividend. The multiples use NIBD including leases, consistent with IFRS 16 EBIT.
-- **Historical data** is pulled with `INDEX`/`MATCH` on the year header. Peer medians use `AGGREGATE` so error cells are ignored. The rating uses `IFS`.
+- **Historical data and peer medians** are kept as values. The workbook supplied with the case is not included here. The rating uses `IFS`.
 
 ## What changed against the submitted version
 
