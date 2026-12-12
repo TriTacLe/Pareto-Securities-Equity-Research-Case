@@ -2,7 +2,7 @@
 
 **BUY** | Target price NOK 70 | Share price NOK 54.7 | Upside +28.0% | Expected total return +34.5%
 
-Information as of 12 February 2026, the submission date. This is the revised version of our case: the original submission (HOLD, NOK 60.24) is kept under the git tag `submitted-2026-02-12`, and the changes are listed [below](#what-changed-against-the-submitted-version).
+Information as of 12 February 2026, the submission date. This is the revised version of our case: the original submission was HOLD, NOK 60.24, and the changes are listed [below](#what-changed-against-the-submitted-version).
 
 <p align="center">
   <img src="assets/slide6.png" alt="Valuation slide: football field, target price build, scenarios and WACC sensitivity" width="760"/>
