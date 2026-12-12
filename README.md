@@ -77,7 +77,6 @@ Open `bouvet-case-2026.xlsx` in Excel 365 or LibreOffice; it recalculates on ope
 | Sensitivity | WACC x terminal growth and peer premium x DCF weight grids, built with `LET` and `SUMPRODUCT` |
 | Checks | 13 integrity checks and a master flag; all read OK |
 | Sources | APA 7 references |
-| Model, FTE, Peer table, Historical multiples, Case | The data supplied with the case, with broken references cleaned up |
 
 How the forecast works:
 
@@ -85,7 +84,7 @@ How the forecast works:
 - **Working days** come from `NETWORKDAYS` on a Norwegian holiday table. The table reproduces Bouvet's reported working days exactly for every year from 2021 to 2024 and for each reported quarter of 2025 (Q1 to Q3).
 - **Salaries** are cost per FTE times FTE, growing with wage inflation. EBITDA margin is an output, so price versus wage growth drives it.
 - **Free cash flow** treats lease payments as an operating cost. The equity bridge then adds cash excluding leases, rolled from NOK 373m at Q3'25 to NOK 435m at 31 Dec 2025E with Q4'25 cash flow less the Q4 interim dividend. The multiples use NIBD including leases, consistent with IFRS 16 EBIT.
-- **Historical data** is pulled with `INDEX`/`MATCH` on the year header. Peer medians use `AGGREGATE` so error cells are ignored. The rating uses `IFS`.
+- **Historical data and peer medians** are kept as values. The workbook supplied with the case is not included here. The rating uses `IFS`.
 
 ## What changed against the submitted version
 
