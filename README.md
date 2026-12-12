@@ -8,12 +8,6 @@ Information as of 12 February 2026, the submission date. This is the revised ver
   <img src="assets/slide6.png" alt="Valuation slide: football field, target price build, scenarios and WACC sensitivity" width="760"/>
 </p>
 
-## Case team: Forvaltningsgruppen at TIHLDE
-
-<p align="center">
-  <img src="assets/slide2.png" alt="Case team slide" width="700"/>
-</p>
-
 ## The case
 
 The task was a full equity analysis of **Bouvet ASA** (Oslo Børs: BOUV), a Norwegian IT consultancy, with a buy, sell or hold recommendation and a target price, delivered in a four-slide template with the Excel model attached.
